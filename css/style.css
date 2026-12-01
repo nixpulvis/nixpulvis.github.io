@@ -84,6 +84,10 @@
 
 html {
   height: 100%;
+  /* Keep phones from enlarging some text on their own, like Safari does in
+     landscape, which blew up parts of the footer but not the rest. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
